@@ -35,46 +35,6 @@
 
 ---
 
-## 📸 Screenshots
-
-<div align="center">
-  <table>
-    <tr>
-      <td align="center"><img src="screenshots/home.jpg" width="220" alt="Home Screen"/></td>
-      <td align="center"><img src="screenshots/window.jpg" width="220" alt="Floating Window"/></td>
-    </tr>
-    <tr>
-      <td align="center"><b>Home & Library</b></td>
-      <td align="center"><b>Floating Overlay</b></td>
-    </tr>
-    <tr>
-      <td align="center"><img src="screenshots/countdown.jpg" width="220" alt="Countdown Screen"/></td>
-      <td align="center"><img src="screenshots/settings.jpg" width="220" alt="Settings Screen"/></td>
-    </tr>
-    <tr>
-      <td align="center"><b>Countdown</b></td>
-      <td align="center"><b>Recording Settings</b></td>
-    </tr>
-    <tr>
-      <td align="center"><img src="screenshots/tile.jpg" width="220" alt="Quick Settings Tile"/></td>
-      <td align="center"><img src="screenshots/about.jpg" width="220" alt="About Screen"/></td>
-    </tr>
-    <tr>
-      <td align="center"><b>Quick Settings</b></td>
-      <td align="center"><b>About</b></td>
-    </tr>
-    <tr>
-      <td align="center"><img src="screenshots/luancher.jpg" width="220" alt="Adaptive Launcher Icon"/></td>
-      <td align="center"><img src="app/logo.png" width="220" alt="App Icon"/></td>
-    </tr>
-    <tr>
-      <td align="center"><b>Adaptive Icon</b></td>
-      <td align="center"><b>App Icon</b></td>
-    </tr>
-  </table>
-</div>
-
----
 
 ## Features
 
@@ -219,4 +179,4 @@ SOFTWARE.
 ```
 
 ## One UI style build
-Neutral light/dark theme, rounded cards, new icon, library statistics. Push to GitHub, then run Actions > Build APK. Use the debug APK; the release APK is signed with a temporary test key, so uninstall the old one before installing a new CI build.
+Neutral light/dark theme, rounded cards, library statistics. Push to GitHub, then run Actions > Build APK. Use the debug APK; the release APK is signed with a temporary test key, so uninstall the old one before installing a new CI build.
